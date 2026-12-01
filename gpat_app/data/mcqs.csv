@@ -1,0 +1,13 @@
+topic,question,option_a,option_b,option_c,option_d,answer,explanation
+Sulfonamides,Sulfonamides act by inhibiting which enzyme?,Dihydrofolate reductase,Dihydropteroate synthase,Thymidylate synthase,DNA gyrase,B,They are PABA analogues that competitively inhibit dihydropteroate synthase.
+Fluoroquinolones,The primary target of ciprofloxacin in Gram-negative bacteria is,Transpeptidase,30S ribosome,DNA gyrase,Cell membrane,C,Fluoroquinolones inhibit DNA gyrase (Gram-negative) and topoisomerase IV (Gram-positive).
+Fluoroquinolones,Introduction of fluorine at which position gives fluoroquinolones?,C-3,C-6,C-7,C-8,B,The 6-fluoro group increases gyrase binding and cell penetration.
+Benzodiazepines,Which substituent at C-7 increases benzodiazepine activity?,Electron-donating methyl,Electron-withdrawing chloro or nitro,Hydroxyl,No substituent,B,An electron-withdrawing group at C-7 is required for good activity.
+Benzodiazepines,The specific antagonist used in benzodiazepine overdose is,Naloxone,Atropine,Flumazenil,Physostigmine,C,Flumazenil competitively blocks the benzodiazepine site on GABA-A receptors.
+Opioids,Heroin is chemically,3-O-methylmorphine,3 6-diacetylmorphine,N-allylnormorphine,6-ketomorphine,B,Diacetylation makes heroin more lipophilic so it enters the brain faster.
+Opioids,Replacing N-methyl of morphine with N-allyl gives,A stronger agonist,An opioid antagonist,An antitussive,An inactive compound,B,N-allyl substitution gives antagonist activity (nalorphine; naloxone).
+ACE inhibitors,Dry cough with ACE inhibitors is due to accumulation of,Angiotensin II,Renin,Bradykinin,Aldosterone,C,ACE also breaks down bradykinin; its build-up causes cough.
+Beta-blockers,Which enantiomer of aryloxypropanolamine beta-blockers is more active?,R,S,Both equal,Racemate only,B,The S-enantiomer has much higher beta-receptor affinity.
+NSAIDs,The active enantiomer of ibuprofen is,R(−),S(+),Meso form,Both inactive,B,S(+)-ibuprofen inhibits COX; R(−) is partly converted to S in vivo.
+Proton pump inhibitors,Omeprazole is activated to its active form in,Liver,Alkaline intestine,Acidic parietal cell canaliculi,Plasma,C,It is an acid-activated prodrug forming a sulfenamide that binds the pump.
+Penicillins,Which structural feature distinguishes amoxicillin from ampicillin?,Para-hydroxyl group on the phenyl ring,Isoxazole ring,Extra beta-lactam ring,Methoxy groups,A,The p-OH group improves oral absorption of amoxicillin.
